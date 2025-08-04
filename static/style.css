@@ -1,0 +1,9 @@
+body {
+background-image: url("/static/background.png");
+text-align: center;
+font-size: 3vh;
+font-weight: 1000;
+}
+h1 {
+font-size: 6vh;;
+}

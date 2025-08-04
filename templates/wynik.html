@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projekt końcowy</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h2>Gratulacje, {{ nick }}</h2>
+<p>Twój wynik: {{ wynik }}/5</p>
+<h3>Twoje odpowiedzi:</h3>
+<ul>
+    {% for el in odpow %}
+    <li>{{ el["dzialanie"] }} = {{ el["wlasc_odp"] }}. Twoja odpowiedź: {{ el["twoja_odp"] }}</li>
+    {% endfor %}
+</ul>
+<p><a href="{{ url_for('strona_glowna') }}">Strona główna</a></p>
+</body>
+</html>

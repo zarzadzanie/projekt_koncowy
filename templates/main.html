@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projekt końcowy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Konkurs matematyczny</h1>
+<form method="POST">
+<label>Podaj nick by zacząć konkurs:</label>
+    <input type="text" name="nick" required>
+    <button type="submit">Start</button>
+</form>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<details>
+    <summary>Tablica wyników:</summary>
+    <ol>
+        {% for el in topka %}
+            <li>{{ el["nick"] }} - {{ el["wynik"] }}</li>
+        {% endfor %}
+    </ol>
+
+</details>
+</body>
+</html>
